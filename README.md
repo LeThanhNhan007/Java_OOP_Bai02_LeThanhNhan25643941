@@ -9,4 +9,4 @@ Bài tập quản lý Sinh viên - OOP Java.
 
 ## Minh chứng kết quả chạy chương trình (Demo Output)
 
-![Kết quả chạy chương trình](bai02mc.jpg)
+![Kết quả chạy chương trình](bai02mc.JPG)
